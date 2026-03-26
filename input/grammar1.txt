@@ -1,0 +1,5 @@
+# Grammar 1: Classic Expression Grammar (with left recursion)
+# Demonstrates: left recursion removal + FIRST/FOLLOW + LL(1) table
+Expr -> Expr + Term | Term
+Term -> Term * Factor | Factor
+Factor -> ( Expr ) | id

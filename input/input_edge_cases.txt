@@ -1,0 +1,7 @@
+# Edge cases (grammar1.txt)
+# Single token
+id
+# Deeply nested
+( ( id ) )
+# Long chain
+id + id + id + id + id

@@ -1,0 +1,7 @@
+# Input strings with errors (grammar1.txt)
+# Missing operand after +
+id + * id
+# Unmatched parenthesis
+( id + id
+# Extra operator
+id + + id

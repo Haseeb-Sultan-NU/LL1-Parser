@@ -1,0 +1,3 @@
+# Grammar 3: Statement grammar (dangling-else, not LL(1) by itself)
+Stmt -> if Cond then Stmt | if Cond then Stmt else Stmt | a
+Cond -> b

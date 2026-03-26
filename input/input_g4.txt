@@ -1,0 +1,8 @@
+# Valid inputs for grammar4 (Start -> Alpha a | b)
+# After transformation: Start -> Alpha a | b
+#                       Alpha -> b d AlphaPrime | AlphaPrime
+#                       AlphaPrime -> c AlphaPrime | a d AlphaPrime | epsilon
+b
+a
+c a
+b d a

@@ -1,0 +1,3 @@
+# Grammar 4: Indirect Left Recursion (assignment 7.4)
+Start -> Alpha a | b
+Alpha -> Alpha c | Start d | epsilon

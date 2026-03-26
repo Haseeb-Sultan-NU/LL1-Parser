@@ -1,0 +1,11 @@
+# Input strings for grammar3.txt (Statement / dangling-else grammar)
+# Stmt -> if Cond then Stmt | if Cond then Stmt else Stmt | a
+# Cond -> b
+# Valid strings
+a
+if b then a
+if b then a else a
+if b then if b then a else a
+# Invalid strings
+if b then
+if then a

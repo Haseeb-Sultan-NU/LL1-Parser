@@ -1,0 +1,7 @@
+# Valid input strings for the expression grammar (grammar1.txt)
+id + id * id
+( id + id ) * id
+id * id + id
+id
+( id )
+id + id + id

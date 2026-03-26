@@ -1,0 +1,4 @@
+# Grammar 2: Simple grammar (assignment 7.1)
+Start -> First Second
+First -> a | epsilon
+Second -> b

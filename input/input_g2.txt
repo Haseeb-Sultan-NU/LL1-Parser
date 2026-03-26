@@ -1,0 +1,3 @@
+# Valid inputs for grammar2: Start -> First Second, First -> a | epsilon, Second -> b
+a b
+b
